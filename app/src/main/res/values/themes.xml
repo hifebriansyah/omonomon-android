@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="back">#1B1D23</color>
+    <!-- Only the window before the first frame; everything else is drawn by Compose (ui/Theme.kt). -->
+    <style name="Theme.Omonomon" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/back</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the app's name: the texts come from the website (assets/text-*.json, tools/sync_data.py). -->
+<resources>
+    <string name="app_name" translatable="false">Omon Omon</string>
+</resources>

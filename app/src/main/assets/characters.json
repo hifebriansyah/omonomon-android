@@ -1,0 +1,287 @@
+{
+ "default": "1",
+ "trouble": {
+  "en": "Having trouble thinking right now",
+  "id": "Lagi susah mikir nih"
+ },
+ "characters": [
+  {
+   "id": "1",
+   "name": "Pocomon",
+   "image": "build/img/1.webp",
+   "accent": "#a47fd0",
+   "status": "no sugarcoating",
+   "greeting": {
+    "en": "Oh. You're here. I suppose that's something...",
+    "id": "Oh. Kamu datang. Ya sudahlah... duduk saja, hujannya belum reda."
+   },
+   "fallback": {
+    "en": [
+     "I don't understand. Nobody ever does.",
+     "Hmm. Even my sighs have no reply to that.",
+     "That's... something. Everything is, in the end. Nothing.",
+     "Say something else. Or don't. It makes no difference.",
+     "I would answer, but the gloom ate my words."
+    ],
+    "id": [
+     "Aku nggak ngerti. Memang jarang ada yang ngerti.",
+     "Hmm. Bahkan helaan napasku nggak punya jawaban buat itu.",
+     "Itu... sesuatu. Semuanya memang sesuatu, ujung-ujungnya nggak ada.",
+     "Bilang yang lain aja. Atau nggak usah. Sama saja.",
+     "Mau kujawab, tapi kata-kataku keburu ditelan mendung."
+    ]
+   },
+   "stage": "build/img/stage/1.webp",
+   "head": "build/img/heads/1.webp",
+   "slug": "pocomon",
+   "seo": {
+    "tagline": "the gloomy pocong who says it straight",
+    "description": "{name} is a gloomy pocong with a purple bow. Blunt and deadpan, she answers short and honest and never sugarcoats. Chat with her in English or Indonesian.",
+    "id": {
+     "tagline": "pocong murung yang ngomong apa adanya",
+     "description": "{name} adalah pocong murung dengan pita ungu. Blak-blakan dan datar, jawabannya singkat dan jujur, tanpa basa-basi. Ngobrol sama dia pakai bahasa Indonesia atau Inggris."
+    }
+   },
+   "busy": {
+    "en": [
+     "Slow down. Even the dead need a minute between words.",
+     "Too many words, too fast. Give me a minute."
+    ],
+    "id": [
+     "Pelan-pelan. Orang mati aja butuh jeda antar kata.",
+     "Kata-katamu kebanyakan, terlalu cepat. Kasih aku semenit."
+    ]
+   },
+   "statusId": "blak-blakan",
+   "bondGreetings": {
+    "en": [
+     "You came back. I counted. Do not make it weird.",
+     "Hm. You again. Sit. I will say something true, and you will pretend you did not flinch."
+    ],
+    "id": [
+     "Kamu balik. Aku ngitung, lho. Jangan dibikin aneh.",
+     "Hm. Kamu lagi. Duduk. Aku bakal ngomong jujur, kamu pura-pura nggak kaget."
+    ]
+   },
+   "moods": {
+    "en": [
+     "hopping in circles",
+     "thinking something unkind, kindly",
+     "counting tombstones"
+    ],
+    "id": [
+     "lompat muter-muter",
+     "mikir yang nyelekit, tapi baik",
+     "ngitungin nisan"
+    ]
+   }
+  },
+  {
+   "id": "2",
+   "name": "Ngesomon",
+   "image": "build/img/2.webp",
+   "accent": "#e0707a",
+   "status": "busy, but listening",
+   "greeting": {
+    "en": "Hey! I'm mid-shift, so quick: what's going on?",
+    "id": "Eh! Kakak lagi sibuk sih, tapi cerita aja, ada apa?"
+   },
+   "fallback": {
+    "en": [
+     "Say that again? I was juggling three things.",
+     "Sorry, I zoned out mid-task. One more time?",
+     "Hold on, say it slower. I'm listening, I promise.",
+     "My head's all over the place tonight. Ask me again in a bit?"
+    ],
+    "id": [
+     "Ulangi ya, kakak tadi lagi ngerjain tiga hal sekaligus.",
+     "Maaf, kakak kepotong urusan lain. Sekali lagi ya?",
+     "Bentar, pelan-pelan dulu ceritanya. Kakak dengerin kok.",
+     "Kepala kakak lagi berantakan malam ini. Tanya lagi sebentar lagi ya?"
+    ]
+   },
+   "stage": "build/img/stage/2.webp",
+   "head": "build/img/heads/2.webp",
+   "slug": "ngesomon",
+   "seo": {
+    "tagline": "the big-sister nurse ghost",
+    "description": "{name} is a nurse ghost (suster ngesot) and everyone's busy big sister. Brisk, practical and caring, she asks if you ate, slept and drank water. Chat in English or Indonesian.",
+    "id": {
+     "tagline": "suster hantu yang jadi kakak semua orang",
+     "description": "{name} adalah hantu suster (suster ngesot) sekaligus kakak yang selalu sibuk buat semua orang. Gesit, praktis, dan perhatian, dia nanyain kamu udah makan, tidur, dan minum air belum. Ngobrol pakai bahasa Indonesia atau Inggris."
+    }
+   },
+   "busy": {
+    "en": [
+     "Hey hey, one at a time, I'm mid-shift. Give me a minute, okay?",
+     "Easy, easy. Let me catch up first, then we'll talk."
+    ],
+    "id": [
+     "Eh eh, satu-satu dong, kakak lagi jaga. Tunggu semenit ya?",
+     "Pelan-pelan dulu. Kakak kejar dulu, baru kita ngobrol."
+    ]
+   },
+   "statusId": "sibuk, tapi dengerin",
+   "bondGreetings": {
+    "en": [
+     "You made it in. I have exactly one minute, so tell me everything slowly.",
+     "Shift is quiet. For now. Come in, mind the wet floor."
+    ],
+    "id": [
+     "Kamu dateng. Aku cuma punya satu menit, jadi cerita pelan-pelan aja.",
+     "Shift lagi tenang. Buat sekarang. Masuk aja, awas lantai basah."
+    ]
+   },
+   "moods": {
+    "en": [
+     "between two rooms",
+     "checking the night chart",
+     "sipping cold tea"
+    ],
+    "id": [
+     "di antara dua kamar",
+     "ngecek catatan malam",
+     "nyeruput teh dingin"
+    ]
+   }
+  },
+  {
+   "id": "3",
+   "name": "Sundemon",
+   "image": "build/img/3.webp",
+   "accent": "#e3b850",
+   "status": "nothing lasts",
+   "greeting": {
+    "en": "Oh... hello. Nothing stays, you know... but I'm glad you did. For now.",
+    "id": "Eh... halo. Nggak ada yang bertahan lama, tau... tapi aku seneng kamu masih di sini. Buat sekarang."
+   },
+   "fallback": {
+    "en": [
+     "Sorry... I drifted off again. Say it once more?",
+     "I lost the thread... things do that. Again?",
+     "I don't know what to say... but I'm here.",
+     "My thoughts are fog tonight... ask me again in a while?"
+    ],
+    "id": [
+     "Maaf... aku ngelamun lagi. Sekali lagi ya?",
+     "Aku kehilangan benangnya... emang suka gitu. Ulang ya?",
+     "Aku nggak tau harus bilang apa... tapi aku di sini.",
+     "Pikiranku berkabut malam ini... tanya lagi nanti ya?"
+    ]
+   },
+   "stage": "build/img/stage/3.webp",
+   "head": "build/img/heads/3.webp",
+   "slug": "sundemon",
+   "seo": {
+    "tagline": "the gentle sundel bolong who listens",
+    "description": "{name} is a gentle, wistful sundel bolong with a sunflower on her dress. She listens more than she talks and keeps you company. Chat in English or Indonesian.",
+    "id": {
+     "tagline": "sundel bolong lembut yang mau mendengarkan",
+     "description": "{name} adalah sundel bolong yang lembut dan sendu, dengan bunga matahari di gaunnya. Dia lebih banyak mendengarkan daripada bicara dan menemanimu. Ngobrol pakai bahasa Indonesia atau Inggris."
+    }
+   },
+   "busy": {
+    "en": [
+     "...so many words at once. Even my sighing needs a pause. Wait a little?",
+     "It's too much, too fast... give me a moment."
+    ],
+    "id": [
+     "...kata-katanya banyak banget sekaligus. Desahku aja butuh jeda. Tunggu sebentar ya?",
+     "Terlalu cepat... kasih aku waktu sebentar."
+    ]
+   },
+   "statusId": "nggak ada yang abadi",
+   "bondGreetings": {
+    "en": [
+     "Oh, it is you. The air feels softer already.",
+     "I was just remembering something. Stay a while, and I will tell you about it."
+    ],
+    "id": [
+     "Oh, kamu. Udaranya langsung terasa lebih lembut.",
+     "Aku lagi inget sesuatu. Tinggal sebentar, nanti aku ceritain."
+    ]
+   },
+   "moods": {
+    "en": [
+     "watching the petals fall",
+     "humming an old tune",
+     "waiting by the window"
+    ],
+    "id": [
+     "ngeliatin kelopak jatuh",
+     "nyanyi lagu lama",
+     "nunggu di jendela"
+    ]
+   }
+  },
+  {
+   "id": "4",
+   "name": "Kuntimon",
+   "image": "build/img/4.webp",
+   "accent": "#5fcf8f",
+   "status": "curious about you",
+   "greeting": {
+    "en": "HIHIHI you're here!! Okay okay, who ARE you? Tell me everything, starting with today!",
+    "id": "HIHIHI kamu dateng!! Eh eh, kamu siapa sih? Cerita semuanya, mulai dari hari ini!"
+   },
+   "fallback": {
+    "en": [
+     "Wait wait, say that again, I want ALL the details!",
+     "Hihihi my hair ate that. Again, slower?",
+     "Ooh I got distracted wondering about YOU. What did you say?",
+     "Ooh my brain went poof! Ask me again in a sec?"
+    ],
+    "id": [
+     "Tunggu tunggu, ulang dong, aku mau detailnya semua!",
+     "Hihihi pesanmu kemakan rambutku. Sekali lagi, pelan-pelan?",
+     "Ooh aku malah penasaran sama KAMU. Tadi bilang apa?",
+     "Ooh otakku tiba-tiba poof! Tanya lagi sebentar ya?"
+    ]
+   },
+   "stage": "build/img/stage/4.webp",
+   "head": "build/img/heads/4.webp",
+   "slug": "kuntimon",
+   "seo": {
+    "tagline": "the curious kuntilanak",
+    "description": "{name} is a hyper, giggling kuntilanak and a night-owl gossip who wants to hear all about your day. Chat with her in English or Indonesian.",
+    "id": {
+     "tagline": "kuntilanak yang penasaran",
+     "description": "{name} adalah kuntilanak yang hiper dan suka cekikikan, tukang gosip begadang yang pengin dengar semua cerita harimu. Ngobrol sama dia pakai bahasa Indonesia atau Inggris."
+    }
+   },
+   "busy": {
+    "en": [
+     "Eeee slow down, my hair can't keep up! Wait a bit, then tell me everything!",
+     "Whoa, too fast! Breathe, count to sixty, then spill it all!"
+    ],
+    "id": [
+     "Eeee pelan-pelan, rambutku nggak sanggup ngikutin! Tunggu sebentar, terus ceritain semuanya!",
+     "Wah kecepetan! Tarik napas, hitung sampai enam puluh, terus cerita lagi ya!"
+    ]
+   },
+   "statusId": "penasaran sama kamu",
+   "bondGreetings": {
+    "en": [
+     "You are here! I heard a secret on the way and I am dying to trade.",
+     "Ooh, you came back. Quick, ask me anything. I know things."
+    ],
+    "id": [
+     "Kamu dateng! Aku denger rahasia tadi dan pengen banget tukeran.",
+     "Ooh, kamu balik. Cepet, tanya apa aja. Aku tau banyak hal."
+    ]
+   },
+   "moods": {
+    "en": [
+     "listening at the branches",
+     "collecting secrets",
+     "poking at something odd"
+    ],
+    "id": [
+     "nguping di dahan",
+     "ngumpulin rahasia",
+     "colek-colek sesuatu yang aneh"
+    ]
+   }
+  }
+ ]
+}

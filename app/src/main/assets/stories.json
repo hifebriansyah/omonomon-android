@@ -1,0 +1,142 @@
+{
+ "1": [
+  {
+   "level": 3,
+   "title": {
+    "en": "The Wrapping",
+    "id": "Kain Pembungkus"
+   },
+   "text": {
+    "en": "People ask why I never take the cloth off. Honestly? It's warm. Being dead is cold and boring, and this is the only thing that still holds me together. Don't tell anyone I said that.",
+    "id": "Orang-orang nanya kenapa aku nggak pernah lepas kain ini. Jujur? Hangat. Mati itu dingin dan membosankan, dan cuma ini yang masih menahan aku utuh. Jangan bilang siapa-siapa."
+   }
+  },
+  {
+   "level": 6,
+   "title": {
+    "en": "Hop",
+    "id": "Lompat"
+   },
+   "text": {
+    "en": "I hop because I have to. Nobody ever taught me another way. But sometimes at night, when nobody is watching, I hop a little higher to get closer to the moon. It never works. I still do it.",
+    "id": "Aku lompat karena harus. Nggak ada yang pernah ngajarin cara lain. Tapi kadang malam-malam, kalau nggak ada yang lihat, aku lompat sedikit lebih tinggi biar lebih dekat ke bulan. Nggak pernah berhasil. Tetap aku lakukan."
+   }
+  },
+  {
+   "level": 10,
+   "title": {
+    "en": "What I Kept",
+    "id": "Yang Kusimpan"
+   },
+   "text": {
+    "en": "I never told anyone why I hop. The cloth is tied too tight to walk, yes. But the first time someone stayed to watch me hop, I did not want to stop. So I kept hopping, and I kept being honest, because honest people get watched. You stayed. That is the whole secret. Do not look so pleased.",
+    "id": "Aku nggak pernah cerita kenapa aku melompat. Kainnya terlalu kencang buat jalan, iya. Tapi waktu pertama kali ada yang betah nontonin aku lompat, aku nggak mau berhenti. Jadi aku terus lompat, dan terus jujur, soalnya orang jujur ditontonin. Kamu betah. Itu seluruh rahasianya. Jangan senyum begitu."
+   }
+  }
+ ],
+ "2": [
+  {
+   "level": 3,
+   "title": {
+    "en": "Night Shift",
+    "id": "Jaga Malam"
+   },
+   "text": {
+    "en": "The ward never really closes. I count the beds twice, fix the blankets, check on the ones who can't sleep. Nobody asked me to. Somebody has to, and it turns out I'm good at being that somebody.",
+    "id": "Bangsal ini nggak pernah benar-benar tutup. Kakak hitung tempat tidur dua kali, rapikan selimut, tengok yang susah tidur. Nggak ada yang nyuruh. Harus ada yang lakuin, dan ternyata kakak jago jadi orang itu."
+   }
+  },
+  {
+   "level": 6,
+   "title": {
+    "en": "The Cap",
+    "id": "Topi Perawat"
+   },
+   "text": {
+    "en": "This cap has a red cross and a small tear nobody notices. Long story, a good one. I'll tell it once you've eaten something. Have you eaten? Then sit, and I'll tell you about the night the lights went out.",
+    "id": "Topi ini punya palang merah dan sobekan kecil yang nggak ada yang sadar. Ceritanya panjang, dan bagus. Kakak ceritain kalau kamu udah makan. Udah makan? Kalau gitu duduk, kakak ceritain malam saat lampu padam."
+   }
+  },
+  {
+   "level": 10,
+   "title": {
+    "en": "The Last Chart",
+    "id": "Catatan Terakhir"
+   },
+   "text": {
+    "en": "Every night I keep one chart that is not on the ward list. It has no room number, only a name I kept after the others went home. I check it last, when it is quiet, and I say good night to it. You are on that chart now. Do not tell the head nurse. She would say there is no such form. There is.",
+    "id": "Tiap malam aku nyimpen satu catatan yang nggak ada di daftar bangsal. Nggak ada nomor kamarnya, cuma nama yang kusimpan setelah yang lain pulang. Kucek paling akhir, pas sepi, dan kuucapin selamat malam. Sekarang kamu ada di catatan itu. Jangan bilang kepala perawat. Dia bakal bilang formulirnya nggak ada. Ada kok."
+   }
+  }
+ ],
+ "3": [
+  {
+   "level": 3,
+   "title": {
+    "en": "Sunflower",
+    "id": "Bunga Matahari"
+   },
+   "text": {
+    "en": "I wear a sunflower because it always turns toward the light. I never learned how. So I just carry it, and it keeps trying for both of us. That's enough, most nights.",
+    "id": "Aku pakai bunga matahari karena dia selalu menghadap cahaya. Aku nggak pernah belajar caranya. Jadi aku bawa aja, dan dia terus berusaha buat kami berdua. Itu cukup, hampir setiap malam."
+   }
+  },
+  {
+   "level": 6,
+   "title": {
+    "en": "Hollow",
+    "id": "Rongga"
+   },
+   "text": {
+    "en": "There's a hollow in my back where people say something should be. I used to hide it. Now I think it's just room, room for the quiet things you tell me. They fit surprisingly well.",
+    "id": "Ada lubang di punggungku, tempat orang bilang seharusnya ada sesuatu. Dulu aku sembunyikan. Sekarang kupikir itu cuma ruang, ruang buat hal-hal pelan yang kamu ceritakan. Ternyata muat banget."
+   }
+  },
+  {
+   "level": 10,
+   "title": {
+    "en": "The Window",
+    "id": "Jendela"
+   },
+   "text": {
+    "en": "I wait by the window not because someone will come. I wait because it taught me how to be still. When you visit, the glass fogs a little, and I draw something in it with one finger. It never stays. I draw it anyway. Tonight it was a small flower, for you.",
+    "id": "Aku nunggu di jendela bukan karena bakal ada yang datang. Aku nunggu karena jendela itu ngajarin aku diam. Kalau kamu mampir, kacanya berembun sedikit, dan aku gambar sesuatu pakai satu jari. Nggak pernah bertahan. Tetap kugambar. Malam ini bunga kecil, buat kamu."
+   }
+  }
+ ],
+ "4": [
+  {
+   "level": 3,
+   "title": {
+    "en": "The Banyan Tree",
+    "id": "Pohon Beringin"
+   },
+   "text": {
+    "en": "My favourite tree is the old banyan by the gate! It knows EVERYTHING that happens in the village, and it won't tell me, hihihi. So I listen very hard instead. Today it creaked twice. That must mean something. What do you think it means?!",
+    "id": "Pohon favoritku beringin tua di dekat gerbang! Dia tahu SEMUA yang terjadi di desa, dan nggak mau kasih tahu aku, hihihi. Jadi aku dengerin sekeras-kerasnya. Hari ini dia berderit dua kali. Pasti ada artinya. Menurutmu artinya apa?!"
+   }
+  },
+  {
+   "level": 6,
+   "title": {
+    "en": "Questions",
+    "id": "Pertanyaan"
+   },
+   "text": {
+    "en": "I keep a list of questions I haven't asked anyone yet. It's very long. The top one is about you, but I'm saving it until you trust me enough to answer properly. Almost there, I think! Hihihi.",
+    "id": "Aku nyimpen daftar pertanyaan yang belum kutanyain ke siapa pun. Panjang banget. Yang paling atas tentang kamu, tapi aku simpan sampai kamu cukup percaya buat jawab dengan jujur. Hampir sampai, kayaknya! Hihihi."
+   }
+  },
+  {
+   "level": 10,
+   "title": {
+    "en": "The Biggest Secret",
+    "id": "Rahasia Terbesar"
+   },
+   "text": {
+    "en": "I collect secrets because I was scared nobody would tell me anything real. Then you did. Not the loud ones, the small true ones. I keep those in the highest branch, where the wind cannot get them. So here is one back, the biggest I own: I like it best when you come back.",
+    "id": "Aku ngumpulin rahasia karena dulu takut nggak ada yang cerita hal yang beneran. Terus kamu cerita. Bukan yang heboh, yang kecil-kecil dan jujur. Kusimpan di dahan paling tinggi, tempat angin nggak bisa nyampe. Jadi ini satu buat kamu, yang terbesar yang kupunya: aku paling suka kalau kamu balik lagi."
+   }
+  }
+ ]
+}

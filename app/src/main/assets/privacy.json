@@ -1,0 +1,106 @@
+{
+ "en": [
+  {
+   "title": "What this page is about",
+   "lines": [
+    "Omon Omon is a small hobby project: you chat with four ghost characters. This page says what the app does with your data. It is written in plain words, not as legal advice."
+   ]
+  },
+  {
+   "title": "Kept on this phone only",
+   "lines": [
+    "Your saved chats. \"Clear chat\" in the chat list deletes them.",
+    "Your progress (candles, bond levels, badges, streak), your loved whispers, your nickname and your settings. Removing the app deletes them. If the backup of your phone is on, they can be part of it."
+   ]
+  },
+  {
+   "title": "Sent to our server",
+   "lines": [
+    "Your chat messages, with the last few messages before them, so that the ghost can answer. Our server passes them to an AI service, such as Google's Gemini, which writes the reply. Please don't type anything you want to keep private.",
+    "Comments on whispers: your nickname, your comment and a random id from the app (kept only as a one-way hash). Comments are public to every visitor. Google's Gemini checks each comment before it is shown. You can delete your own comment from the whisper.",
+    "Loves on whispers: the same random id, so that one phone counts once.",
+    "A request log: time, the address that was requested, the app version, status, character, your IP address and country, your message and the reply. It is there to fix problems, stop abuse and watch costs. It is kept for 30 days."
+   ]
+  },
+  {
+   "title": "Who else sees it",
+   "lines": [
+    "Google (Gemini) or another AI service receives your message to write a reply.",
+    "Cloudflare runs our server. Axiom stores the request log.",
+    "The pictures under whispers come from our server or from the site a whisper is about. That site sees your IP address, as any website does.",
+    "The app has no ads and no sign-in. We don't sell your data."
+   ]
+  },
+  {
+   "title": "Your choices",
+   "lines": [
+    "Delete a saved chat any time from the chat list.",
+    "You can ask us to access, correct or delete the data we hold about you, including log lines that contain your IP address."
+   ]
+  },
+  {
+   "title": "Contact",
+   "lines": [
+    "Questions or requests: securhat@googlegroups.com"
+   ]
+  },
+  {
+   "title": "Who this is for",
+   "lines": [
+    "Omon Omon is not aimed at young children. If you think a child has shared personal data with us, contact us and we will delete it."
+   ]
+  }
+ ],
+ "id": [
+  {
+   "title": "Tentang halaman ini",
+   "lines": [
+    "Omon Omon adalah proyek hobi kecil: kamu ngobrol dengan empat karakter hantu. Halaman ini menjelaskan apa yang aplikasi ini lakukan dengan datamu, dengan bahasa sehari-hari."
+   ]
+  },
+  {
+   "title": "Hanya disimpan di ponsel ini",
+   "lines": [
+    "Obrolanmu yang tersimpan. \"Hapus obrolan\" di daftar obrolan akan menghapusnya.",
+    "Progresmu (lilin, level ikatan, lencana, rentetan), bisikan yang kamu sukai, nama panggilan, dan pengaturanmu. Semuanya terhapus jika aplikasi dihapus. Jika cadangan ponselmu aktif, data ini bisa ikut dicadangkan."
+   ]
+  },
+  {
+   "title": "Dikirim ke server kami",
+   "lines": [
+    "Pesan obrolanmu, beserta beberapa pesan sebelumnya, supaya hantu bisa membalas. Server kami meneruskannya ke layanan AI, misalnya Gemini milik Google, yang menulis balasannya. Jangan ketik hal yang ingin kamu rahasiakan.",
+    "Komentar pada bisikan: nama panggilan, komentar, dan ID acak dari aplikasi (disimpan hanya sebagai hash satu arah). Komentar bersifat publik. Gemini memeriksa setiap komentar sebelum ditampilkan. Kamu bisa menghapus komentarmu sendiri dari bisikan itu.",
+    "Tanda suka pada bisikan: ID acak yang sama, supaya satu ponsel dihitung satu kali.",
+    "Log permintaan: waktu, alamat yang diminta, versi aplikasi, status, karakter, alamat IP dan negara, pesan dan balasannya. Gunanya memperbaiki masalah, mencegah penyalahgunaan, dan memantau biaya. Disimpan selama 30 hari."
+   ]
+  },
+  {
+   "title": "Siapa lagi yang melihatnya",
+   "lines": [
+    "Google (Gemini) atau layanan AI lain menerima pesanmu untuk menulis balasan.",
+    "Cloudflare menjalankan server kami. Axiom menyimpan log permintaan.",
+    "Gambar di bawah bisikan berasal dari server kami atau dari situs yang dibahas. Situs itu melihat alamat IP-mu, seperti situs web lainnya.",
+    "Aplikasi ini tidak punya iklan dan tidak perlu masuk akun. Kami tidak menjual datamu."
+   ]
+  },
+  {
+   "title": "Pilihanmu",
+   "lines": [
+    "Hapus obrolan tersimpan kapan saja dari daftar obrolan.",
+    "Kamu dapat meminta kami menunjukkan, memperbaiki, atau menghapus data tentangmu, termasuk baris log yang berisi alamat IP-mu."
+   ]
+  },
+  {
+   "title": "Kontak",
+   "lines": [
+    "Pertanyaan atau permintaan: securhat@googlegroups.com"
+   ]
+  },
+  {
+   "title": "Untuk siapa aplikasi ini",
+   "lines": [
+    "Omon Omon tidak ditujukan untuk anak kecil. Jika kamu merasa seorang anak membagikan data pribadi, hubungi kami dan kami akan menghapusnya."
+   ]
+  }
+ ]
+}
